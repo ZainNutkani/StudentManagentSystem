@@ -1,8 +1,10 @@
 <?php
-session_start();
 
-// If user is already logged in, go to dashboard
-if (isset($_SESSION['user_id'])) {
+include('config/config.php');
+include('config/setup.php');
+
+
+if (isset($_SESSION['admin_id'])) {
     header("Location: dashboard.php");
     exit();
 }
